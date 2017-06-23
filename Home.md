@@ -13,6 +13,10 @@ d) 3 -> ORBSLAM detection on undistorted image after equalize histogram was call
 
 e) 4 -> ORBSLAM detection but on originally undistorted image without photometric calibration
 
+f) 5 -> ORBSLAM detection with Shi-Tomasi on originally undistorted image without photometric calibration
+
+g) 6 - > ORBSLAM detection with Harris Corner on originally undistorted image without photometric calibration
+
 * detectionTypeFastThreshold - values used as a threshold in FAST detection (detectionType = 1)
 
 
